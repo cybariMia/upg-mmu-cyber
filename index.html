@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPG MMU Cyberjaya</title>
+    <meta name="description" content="University Peer Group (UPG) MMU Cyberjaya - Uniting students, developing leaders.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <!-- HOW TO ADD LOGO: 
+                 1. Paste your logo file into this folder and name it 'logo.png'
+                 2. Uncomment the image tag below and delete the 'nav-logo-placeholder' div -->
+            <img src="logo.png" alt="UPG Logo" style="height: 45px; width: auto; border-radius: 8px;">
+            <span>MMU Cyberjaya</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#legacy">Legacy</a></li>
+            <li><a href="#membership">Membership</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Section 1: About UPG -->
+    <section id="about" class="hero-section">
+        <div class="glass-container hero-content">
+            <!-- HOW TO ADD HERO LOGO: Uncomment the image tag below and delete the 'hero-logo-container' div -->
+            <img src="logo.png" alt="UPG Logo" style="height: 120px; object-fit: contain; margin-bottom: 2rem;">
+            <h1 class="hero-title">University <span class="highlight">Peer Group</span></h1>
+            <p class="hero-motto" id="hero-motto">"Empowering Peers, Elevating Leaders"</p>
+            
+            <div class="vision-mission">
+                <div class="vm-card">
+                    <div class="vm-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p id="vision-text">To be the leading student organization that fosters unity, leadership, and positive change within and beyond the university.</p>
+                </div>
+                <div class="vm-card">
+                    <div class="vm-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p id="mission-text">To unite students, develop influential leaders, and serve the community through impactful peer mentoring and collaborative programs.</p>
+                </div>
+            </div>
+            <a href="#events" class="btn-primary">Explore Our Activities <i class="fas fa-arrow-down"></i></a>
+        </div>
+        <div class="background-blobs">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+    </section>
+    
+    <!-- Section 2: Leadership (Org Chart) -->
+    <section id="leadership" class="leadership-section">
+        <div class="container">
+            <h2 class="section-title">Club <span class="highlight">Leadership</span></h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">Meet the dedicated team driving UPG MMU Cyberjaya forward.</p>
+            
+            <div id="org-chart-container" class="org-chart-container">
+                <!-- Org Chart will be injected here by script.js -->
+                <div class="org-loading">
+                    <i class="fas fa-sitemap fa-spin"></i>
+                    <p>Building hierarchy...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Events & Updates (Instagram Sync) -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2 class="section-title">Latest Updates & <span class="highlight">Events</span></h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">Follow <a href="https://www.instagram.com/upgcyber/" target="_blank" class="highlight">@upgcyber</a> on Instagram to stay updated on our upcoming activities!</p>
+            
+            <!-- UPG 3-Grid Panorama Event Format -->
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">Click the center card for full event details and registration.</p>
+            
+            <!-- New Smart Event Grid -->
+            <div id="events-grid" class="upg-event-grid">
+                <!-- Data will be injected here automatically by script.js -->
+                <p style="text-align: center; grid-column: 1/-1;">Loading latest events...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Hall of Fame (Dynamic Ticker) -->
+    <section id="legacy" class="alumni-section">
+        <div class="container">
+            <h2 class="section-title">Hall <span class="highlight">of Fame</span></h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 3rem;">Honoring the extraordinary contributions and achievements of UPG's most inspiring members.</p>
+            
+            <div class="hall-of-fame-wrapper">
+                <div id="alumni-grid" class="ticker-track">
+                    <!-- Dynamic cards injected by script.js -->
+                    <div class="ticker-loading">Loading legends...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Membership Status -->
+    <section id="membership" class="membership-section">
+        <div class="glass-container membership-content">
+            <div class="membership-text">
+                <h2 class="section-title">Check Your <span class="highlight">Membership</span></h2>
+                <p>Are you an officially recognized member of the MMU Cyberjaya University Peer Group? Check our live database to confirm your active status.</p>
+                <ul class="membership-benefits">
+                    <li><i class="fas fa-check-circle"></i> Exclusive Event Access</li>
+                    <li><i class="fas fa-check-circle"></i> Leadership Opportunities</li>
+                    <li><i class="fas fa-check-circle"></i> Networking & Growth</li>
+                </ul>
+            </div>
+            <div class="membership-action">
+                <div class="status-card">
+                    <i class="fas fa-id-card status-icon"></i>
+                    <h3>Membership Check</h3>
+                    <p>Enter your Student ID to verify status.</p>
+                    
+                    <div class="search-box">
+                        <input type="text" id="member-id-input" placeholder="e.g. 121110xxxx" maxlength="10">
+                        <button id="btn-check-status" class="btn-check">Check <i class="fas fa-search"></i></button>
+                    </div>
+
+                    <div id="check-result" class="check-result hidden">
+                        <!-- Result will appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <!-- HOW TO ADD FOOTER LOGO: Uncomment the image tag below and delete the 'footer-logo-placeholder' div -->
+                <img src="logo.png" alt="UPG Logo" style="height: 50px; width: auto; border-radius: 8px;">
+                <p>University Peer Group<br>MMU Cyberjaya</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#events">Events</a>
+                <a href="#membership">Membership</a>
+            </div>
+            <div class="social-links">
+                <!-- Social Media Links -->
+                <a href="https://www.instagram.com/upgcyber/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@upgcyber" target="_blank" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.linkedin.com/company/upgcyber/?originalSubdomain=my" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://web.facebook.com/groups/35809603521/?_rdc=1&_rdr#" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 University Peer Group MMU Cyberjaya. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Logic and Data -->
+    <script src="script.js"></script>
+</body>
+</html>
